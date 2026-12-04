@@ -1,0 +1,9 @@
+{
+  "type": "https://fleet-tracker.local/problems/shipment-conflict",
+  "title": "Shipment conflict",
+  "status": 409,
+  "detail": "Shipment PL-1042 is assigned and cannot be assigned again.",
+  "instance": "/v1/shipments/PL-1042/assignment",
+  "shipmentId": "PL-1042",
+  "reasonCode": "ALREADY_ASSIGNED"
+}

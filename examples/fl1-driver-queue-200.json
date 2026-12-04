@@ -1,0 +1,26 @@
+{
+  "driverId": "00000000-0000-4000-a000-000000000002",
+  "generatedAt": "2026-12-02T18:06:00.000Z",
+  "items": [
+    {
+      "id": "PL-1042",
+      "sequence": 1,
+      "status": "assigned",
+      "pickupArea": "Midtown",
+      "dropoffArea": "Old Fourth Ward",
+      "windowStart": "09:00",
+      "windowEnd": "11:00",
+      "assignedVehicleId": "veh_van_18"
+    },
+    {
+      "id": "PL-1043",
+      "sequence": 2,
+      "status": "assigned",
+      "pickupArea": "Virginia-Highland",
+      "dropoffArea": "Inman Park",
+      "windowStart": "11:30",
+      "windowEnd": "13:00",
+      "assignedVehicleId": "veh_van_18"
+    }
+  ]
+}
